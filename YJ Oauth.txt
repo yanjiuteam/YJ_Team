@@ -4,6 +4,7 @@ YJ Oauth是一个中转站，可以跳转到YJ Team的其他所有分站以及�
 公告里都有这个链接，帮助你随时从 A 平台跳转到 B 平台。
 
 ### 发展历程 / Our growth
+> - 2026-12-06 建立**GitHub Organization**。
 > - 2026-12-05 发布**YanJiu Planet**。
 > - 2026-11-25 建立**GitHub Repository**。
 > - 2026-11-08 成立**NLNOJ Team**。
