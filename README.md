@@ -1,4 +1,5 @@
 ### 欢迎来到「YJ Team」OnlineJudge！
+
 ### 置顶公告
 > - **觉得好用的话，请给我们点个[Star](https://github.com/yanjiuteam/YJ_Team)**。
 > - 注意：**现在** YJOJ 项目拥有者是 Nexus_gzh，但研究OJ 和 YJ Team 项目拥有者是 WeiChenrui。（即此网站是 Nexus_gzh 的，YJ Team 是 WeiChenrui）
